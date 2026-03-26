@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bambino Plus Master Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-[#1c1917] text-stone-300 font-sans p-4 md:p-8 selection:bg-amber-700 selection:text-white">
+    <div class="max-w-6xl mx-auto space-y-8">
+        
+        <!-- Header Section -->
+        <header class="text-center py-10 border-b border-stone-800 relative overflow-hidden rounded-3xl bg-gradient-to-b from-stone-900 to-stone-950 shadow-2xl">
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-amber-600 via-orange-500 to-stone-600"></div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-600 tracking-tight flex items-center justify-center gap-4 drop-shadow-sm mb-4">
+                <i data-lucide="coffee" class="w-10 h-10 md:w-14 md:h-14 text-amber-500"></i>
+                Bambino Plus
+            </h1>
+            <p class="text-xl md:text-2xl font-light text-stone-400 max-w-3xl mx-auto">
+                Master Espresso Guide & Workflow Cheat Sheet
+            </p>
+            <div class="mt-6 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-stone-800/50 border border-stone-700 text-sm text-stone-300">
+                <i data-lucide="zap" class="w-4 h-4 text-amber-400"></i>
+                <span>ThermoJet Temperature Surfing & Specialty Dialing</span>
+            </div>
+        </header>
+
+        <!-- The Core Principle -->
+        <section class="bg-stone-900/80 border border-stone-800 rounded-2xl p-6 shadow-lg flex flex-col md:flex-row items-center gap-6">
+            <div class="flex-shrink-0 bg-stone-950 p-4 rounded-full border border-stone-800">
+                <i data-lucide="thermometer" class="w-10 h-10 text-orange-500"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-bold text-stone-100 mb-2">The Core ThermoJet Principle</h2>
+                <p class="text-stone-400 leading-relaxed text-lg">
+                    The Bambino's heating system starts cold and <strong class="text-amber-500">gets hotter as the shot progresses</strong>. 
+                    Therefore, <strong class="text-sky-400">Light Roasts</strong> need more heat and longer extractions, while <strong class="text-orange-600">Dark Roasts</strong> benefit from shorter shots to avoid late-stage bitterness.
+                </p>
+            </div>
+        </section>
+
+        <!-- WORKFLOW SECTIONS -->
+        <div class="space-y-10">
+            
+            <!-- LIGHT ROAST SECTION -->
+            <section class="bg-gradient-to-b from-sky-950/20 to-stone-900 border border-sky-900/50 rounded-2xl p-6 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-5 pointer-events-none">
+                    <i data-lucide="thermometer" class="w-48 h-48 text-sky-400"></i>
+                </div>
+                <div class="mb-6 border-b border-sky-900/30 pb-4 relative z-10">
+                    <h2 class="text-3xl font-bold text-sky-400 flex items-center gap-3">
+                        Light Roast
+                    </h2>
+                    <p class="text-sky-200/60 mt-2">Requires maximum heat. Standard ratios work best for all drink types to balance high acidity.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10">
+                    <!-- Light - Americano -->
+                    <div class="bg-stone-950/50 rounded-xl p-5 border border-stone-800 hover:border-sky-800/50 transition-colors">
+                        <h3 class="text-lg font-bold text-stone-200 mb-4 flex items-center gap-2">
+                            <i data-lucide="droplets" class="w-5 h-5 text-sky-500"></i> Americano
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="thermometer"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preheat</p>
+                                    <p class="font-bold text-stone-200">2 Blank Shots</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-sky-950/30 border-sky-800/50">
+                                <div class="text-stone-500"><i data-lucide="clock"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Wait Time</p>
+                                    <p class="font-bold text-sky-400">10 Seconds</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Keep portafilter locked in!</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="info"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preinfusion</p>
+                                    <p class="font-bold text-stone-200">6 - 8 Seconds</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="coffee"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Ratio</p>
+                                    <p class="font-bold text-stone-200">1:2 (17g → 34-40g)</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Pull shot INTO hot water (~80-85°C)</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="check-circle-2"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Target Time</p>
+                                    <p class="font-bold text-stone-200">28 - 35 Seconds</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Light - Milk Drink -->
+                    <div class="bg-stone-950/50 rounded-xl p-5 border border-stone-800 hover:border-sky-800/50 transition-colors">
+                        <h3 class="text-lg font-bold text-stone-200 mb-4 flex items-center gap-2">
+                            <i data-lucide="coffee" class="w-5 h-5 text-sky-500"></i> Milk Drinks
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="thermometer"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preheat</p>
+                                    <p class="font-bold text-stone-200">2 Blank Shots</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-sky-950/30 border-sky-800/50">
+                                <div class="text-stone-500"><i data-lucide="clock"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Wait Time</p>
+                                    <p class="font-bold text-sky-400">10 Seconds</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Keep portafilter locked in!</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="info"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preinfusion</p>
+                                    <p class="font-bold text-stone-200">6 - 8 Seconds</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="coffee"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Ratio</p>
+                                    <p class="font-bold text-stone-200">1:2 (17g → 34-40g)</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Ristretto not needed; milk balances acidity naturally.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="check-circle-2"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Target Time</p>
+                                    <p class="font-bold text-stone-200">28 - 35 Seconds</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MEDIUM ROAST SECTION -->
+            <section class="bg-gradient-to-b from-amber-950/20 to-stone-900 border border-amber-900/50 rounded-2xl p-6 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-5 pointer-events-none">
+                    <i data-lucide="coffee" class="w-48 h-48 text-amber-500"></i>
+                </div>
+                <div class="mb-6 border-b border-amber-900/30 pb-4 relative z-10">
+                    <h2 class="text-3xl font-bold text-amber-500 flex items-center gap-3">
+                        Medium Roast
+                    </h2>
+                    <p class="text-amber-200/60 mt-2">Balanced heat approach. Slightly shorter yields can help punch through milk.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10">
+                    <!-- Medium - Americano -->
+                    <div class="bg-stone-950/50 rounded-xl p-5 border border-stone-800 hover:border-amber-800/50 transition-colors">
+                        <h3 class="text-lg font-bold text-stone-200 mb-4 flex items-center gap-2">
+                            <i data-lucide="droplets" class="w-5 h-5 text-amber-500"></i> Americano
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="thermometer"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preheat</p>
+                                    <p class="font-bold text-stone-200">1 Blank Shot</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="clock"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Wait Time</p>
+                                    <p class="font-bold text-stone-200">5 - 8 Seconds</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Keep portafilter locked in!</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="info"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preinfusion</p>
+                                    <p class="font-bold text-stone-200">4 - 6 Seconds</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="coffee"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Ratio</p>
+                                    <p class="font-bold text-stone-200">1:2 (17g → 34g)</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Pull shot INTO hot water (~80-85°C)</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="check-circle-2"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Target Time</p>
+                                    <p class="font-bold text-stone-200">26 - 30 Seconds</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Medium - Milk Drink -->
+                    <div class="bg-stone-950/50 rounded-xl p-5 border border-stone-800 hover:border-amber-800/50 transition-colors">
+                        <h3 class="text-lg font-bold text-stone-200 mb-4 flex items-center gap-2">
+                            <i data-lucide="coffee" class="w-5 h-5 text-amber-500"></i> Milk Drinks
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="thermometer"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preheat</p>
+                                    <p class="font-bold text-stone-200">1 Blank Shot</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="clock"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Wait Time</p>
+                                    <p class="font-bold text-stone-200">5 - 8 Seconds</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Keep portafilter locked in!</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="info"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preinfusion</p>
+                                    <p class="font-bold text-stone-200">4 - 6 Seconds</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="coffee"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Ratio</p>
+                                    <p class="font-bold text-stone-200">1:1.5 - 1:2 (17g → 26-34g)</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Slightly shorter yield boosts body in milk.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="check-circle-2"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Target Time</p>
+                                    <p class="font-bold text-stone-200">25 - 30 Seconds</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DARK ROAST SECTION -->
+            <section class="bg-gradient-to-b from-orange-950/20 to-stone-900 border border-orange-900/50 rounded-2xl p-6 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-5 pointer-events-none">
+                    <i data-lucide="thermometer" class="w-48 h-48 text-orange-600 transform rotate-180"></i>
+                </div>
+                <div class="mb-6 border-b border-orange-900/30 pb-4 relative z-10">
+                    <h2 class="text-3xl font-bold text-orange-500 flex items-center gap-3">
+                        Dark Roast
+                    </h2>
+                    <p class="text-orange-200/60 mt-2">Requires limited heat to avoid harshness. Short, intense ristrettos are mandatory for milk drinks.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10">
+                    <!-- Dark - Americano -->
+                    <div class="bg-stone-950/50 rounded-xl p-5 border border-stone-800 hover:border-orange-800/50 transition-colors">
+                        <h3 class="text-lg font-bold text-stone-200 mb-4 flex items-center gap-2">
+                            <i data-lucide="droplets" class="w-5 h-5 text-orange-500"></i> Americano
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="thermometer"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preheat</p>
+                                    <p class="font-bold text-stone-200">1 Blank Shot</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="clock"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Wait Time</p>
+                                    <p class="font-bold text-stone-200">5 Seconds</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Keep portafilter locked in!</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="info"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preinfusion</p>
+                                    <p class="font-bold text-stone-200">5 - 6 Seconds</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="coffee"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Ratio</p>
+                                    <p class="font-bold text-stone-200">Standard (17g → 28-34g)</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Pull shot INTO hot water (~80-85°C). Dilution softens bitterness.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="check-circle-2"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Target Time</p>
+                                    <p class="font-bold text-stone-200">25 - 32 Seconds</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Dark - Milk Drink -->
+                    <div class="bg-stone-950/50 rounded-xl p-5 border border-stone-800 hover:border-orange-800/50 transition-colors">
+                        <h3 class="text-lg font-bold text-stone-200 mb-4 flex items-center gap-2">
+                            <i data-lucide="coffee" class="w-5 h-5 text-orange-500"></i> Milk Drinks
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="thermometer"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preheat</p>
+                                    <p class="font-bold text-stone-200">1 Blank Shot</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-orange-950/30 border-orange-800/50">
+                                <div class="text-stone-500"><i data-lucide="clock"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Wait Time</p>
+                                    <p class="font-bold text-orange-400">5 Seconds</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Keep portafilter locked in!</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="info"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Preinfusion</p>
+                                    <p class="font-bold text-stone-200">3 - 5 Seconds</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="coffee"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Ratio</p>
+                                    <p class="font-bold text-stone-200">Ristretto (17g → 19-22g)</p>
+                                    <p class="text-xs text-stone-500 mt-0.5">Short shot avoids late-stage tail bitterness.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-xl border bg-stone-950/50 border-stone-800/50">
+                                <div class="text-stone-500"><i data-lucide="check-circle-2"></i></div>
+                                <div>
+                                    <p class="text-xs text-stone-400 font-medium uppercase tracking-wider">Target Time</p>
+                                    <p class="font-bold text-stone-200">22 - 26 Seconds</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Nuances & Hidden Controls -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-stone-900 rounded-2xl p-6 border border-stone-800 shadow-lg">
+                <h3 class="text-xl font-bold text-stone-100 flex items-center gap-2 mb-4">
+                    <i data-lucide="zap" class="text-amber-400 w-5 h-5"></i> The Post-Steam Hack
+                </h3>
+                <p class="text-stone-400 mb-4">
+                    Need maximum heat for a stubborn <strong class="text-sky-400">Light Roast</strong>? Steam your milk <strong class="text-stone-200">first</strong>, purge the wand, and pull your espresso immediately. 
+                    <br/><br/>
+                    <em class="text-orange-400/80 text-sm flex items-center gap-1"><i data-lucide="alert-circle" class="w-4 h-4"></i> Do NOT use this for dark roasts; it will over-extract them.</em>
+                </p>
+            </div>
+            
+            <div class="bg-stone-900 rounded-2xl p-6 border border-stone-800 shadow-lg">
+                <h3 class="text-xl font-bold text-stone-100 flex items-center gap-2 mb-4">
+                    <i data-lucide="thermometer" class="text-amber-400 w-5 h-5"></i> Hidden Temp Controls
+                </h3>
+                <ul class="space-y-3 text-stone-400">
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="chevron-right" class="w-5 h-5 text-stone-600 flex-shrink-0"></i>
+                        <span><strong class="text-amber-500">Sour Shot?</strong> Wait longer before brewing (builds heat).</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="chevron-right" class="w-5 h-5 text-stone-600 flex-shrink-0"></i>
+                        <span><strong class="text-amber-500">Bitter Shot?</strong> Brew sooner after blank shot (limits heat).</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Taste Diagnostics -->
+        <section class="bg-stone-900 border border-stone-800 rounded-2xl p-6 md:p-8 shadow-xl">
+            <h3 class="text-2xl font-bold text-stone-100 flex items-center gap-2 mb-6">
+                <i data-lucide="alert-circle" class="text-red-400 w-6 h-6"></i> Taste Diagnostics Guide
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-stone-700 text-stone-400 text-sm uppercase tracking-wider">
+                            <th class="pb-3 px-4">If it tastes...</th>
+                            <th class="pb-3 px-4">Diagnosis</th>
+                            <th class="pb-3 px-4">How to fix it</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-stone-800">
+                        <tr class="hover:bg-stone-800/30 transition-colors">
+                            <td class="py-4 px-4 font-semibold text-amber-500">Sour & Thin</td>
+                            <td class="py-4 px-4 text-stone-300">Under-extracted (Too Fast)</td>
+                            <td class="py-4 px-4 text-stone-400">Grind finer, Wait longer before brewing</td>
+                        </tr>
+                        <tr class="hover:bg-stone-800/30 transition-colors">
+                            <td class="py-4 px-4 font-semibold text-amber-500">Sour but Thick</td>
+                            <td class="py-4 px-4 text-stone-300">Slightly Fast / Cold</td>
+                            <td class="py-4 px-4 text-stone-400">Wait longer before brewing</td>
+                        </tr>
+                        <tr class="hover:bg-stone-800/30 transition-colors">
+                            <td class="py-4 px-4 font-semibold text-amber-500">Bitter & Dry</td>
+                            <td class="py-4 px-4 text-stone-300">Over-extracted (Too Slow)</td>
+                            <td class="py-4 px-4 text-stone-400">Grind coarser, Brew sooner after blank shot</td>
+                        </tr>
+                        <tr class="hover:bg-stone-800/30 transition-colors">
+                            <td class="py-4 px-4 font-semibold text-amber-500">Bitter & Smoky</td>
+                            <td class="py-4 px-4 text-stone-300">Yield Too Long</td>
+                            <td class="py-4 px-4 text-stone-400">Stop the extraction earlier (lower ratio)</td>
+                        </tr>
+                        <tr class="hover:bg-stone-800/30 transition-colors">
+                            <td class="py-4 px-4 font-semibold text-amber-500">Balanced but Muted</td>
+                            <td class="py-4 px-4 text-stone-300">Slightly Slow</td>
+                            <td class="py-4 px-4 text-stone-400">Shorten preinfusion slightly</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Initialize icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
